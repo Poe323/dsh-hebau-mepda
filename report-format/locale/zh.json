@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "报告格式工具包",
+    "description": "中文科技报告格式工具：23 项 .docx 格式检查器、写作规范，以及含 docx 构建脚本的起步包。",
+    "detail": "docs/DETAIL.md"
+  }
+}

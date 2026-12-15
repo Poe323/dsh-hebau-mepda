@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Multi-omics figures",
+    "description": "Publication-ready multi-omics plots rendered by local R: annotated heatmap, volcano, PCA, correlation, box plot, and composition bars, as 600 dpi PNG plus vector PDF.",
+    "detail": "README.md"
+  }
+}

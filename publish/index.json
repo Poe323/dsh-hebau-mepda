@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "微生态制剂研发与应用课题组科研工作台",
+    "en": "HEBAU Microecological Preparation Development and Application Workbench"
+  },
+  "description": {
+    "zh": "河北农业大学微生态制剂开发与应用课题组维护（HEBAU-MEPDA）",
+    "en": "Maintained by the Microecological Preparation Development and Application Research Group, Hebei Agricultural University (HEBAU)."
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-hebau-mepda",
+      "title": {
+        "zh": "微生态制剂研发与应用课题组科研工作台",
+        "en": "HEBAU Microecological Preparation Development and Application Workbench"
+      },
+      "description": {
+        "zh": "本地文献研究、多组学作图、中文报告格式检查与交付物审查。",
+        "en": "Local literature research, multi-omics figures, Chinese report format checks and deliverable review."
+      },
+      "icon": "icons/dsh-hebau-mepda.svg",
+      "author": "姜军坡",
+      "homepage": "https://github.com/Poe323/dsh-hebau-mepda#readme",
+      "repository": {
+        "url": "https://github.com/Poe323/dsh-hebau-mepda"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "literature",
+          "microecology",
+          "multi-omics",
+          "report-format"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "5.1.0",
+          "publishTimestamp": 1797297917,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Poe323/dsh-hebau-mepda.git",
+            "commit": "REPLACE_WITH_40_CHARACTER_COMMIT_SHA"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.2 <0.4.0"
+          }
+        }
+      ]
+    }
+  ]
+}

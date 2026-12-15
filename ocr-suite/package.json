@@ -1,0 +1,42 @@
+{
+  "name": "dsh-ocr-suite",
+  "version": "1.1.0",
+  "description": "OCR toolchain for DeepSeek Harness: find scanned PDFs that have no text layer in a local knowledge base, run RapidOCR over them in parallel on the CPU or on the GPU via DirectML, store the result beside the PDFs and in SQLite, and read it back in slices. Local only — no API key and no credits.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "ocr",
+    "rapidocr",
+    "pymupdf",
+    "scanned-pdf",
+    "text-layer",
+    "knowledge-base"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

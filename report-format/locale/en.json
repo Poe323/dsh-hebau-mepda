@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Report format toolkit",
+    "description": "Chinese scientific report formatting: a 23-item checker for .docx, the writing spec, and a starter kit with docx build scripts.",
+    "detail": "docs/DETAIL.md"
+  }
+}

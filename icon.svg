@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Free literature search">
+  <rect x="7.5" y="5.5" width="13" height="17" rx="2" fill="#E3ECF8" stroke="#2F6FB2" stroke-width="1.5"/>
+  <rect x="10.5" y="10" width="7" height="1.6" rx="0.8" fill="#93ADD0"/>
+  <rect x="10.5" y="13.2" width="6" height="1.6" rx="0.8" fill="#93ADD0"/>
+  <rect x="10.5" y="16.4" width="4.5" height="1.6" rx="0.8" fill="#93ADD0"/>
+  <circle cx="22.5" cy="21.5" r="5.4" fill="none" stroke="#1F5C99" stroke-width="2.2"/>
+  <line x1="26.4" y1="25.4" x2="29.3" y2="28.3" stroke="#1F5C99" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

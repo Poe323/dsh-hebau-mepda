@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "HEBAU Microecological Preparation Development and Application Workbench",
+    "description": "Maintained by the Microecological Preparation Development and Application Research Group, Hebei Agricultural University (HEBAU). Author: 姜军坡 (Jiang Junpo). One local plugin bundle for four research workflows: literature suite (free search/access, board/archive/KB, L1/L2/L3 layering, citation boundaries, recommendations, structured reading, local OCR), 55 multi-omics R figure kinds, Chinese report format checker and starter kit, and deliverable review with independent-review prompts. First run creates an empty data workspace under DSH_HOME; no literature database or PDF library is bundled. Use literature_doctor to check dependencies. No API key and no AI4Scholar credits; tools that query public services or the campus WebVPN use the network as described in each tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}

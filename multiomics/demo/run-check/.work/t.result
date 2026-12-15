@@ -1,0 +1,9 @@
+status=ok
+message=
+png=C:\Users\PC\Documents\deepseek-harness\default-workspace\multiomics-bundle\demo\run-check\pcoa-check.png
+pdf=C:\Users\PC\Documents\deepseek-harness\default-workspace\multiomics-bundle\demo\run-check\pcoa-check.pdf
+width=95
+height=90
+rows=60
+cols=12
+kind=pcoa

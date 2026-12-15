@@ -1,0 +1,4 @@
+- insert:
+    - id: report-format
+      name: '@local/dsh-report-format'
+      config: {}

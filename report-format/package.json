@@ -1,0 +1,25 @@
+{
+  "name": "@local/dsh-report-format",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chinese scientific report formatting: 23-item checker, spec, and starter kit.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

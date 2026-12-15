@@ -1,0 +1,78 @@
+{
+ "name": "dsh-hebau-mepda",
+ "version": "5.1.0",
+ "description": "河北农业大学微生态制剂开发与应用课题组科研工作台（HEBAU-MEPDA；作者：姜军坡）：文献套件、55 种多组学作图、中文报告格式检查与交付物审查；安装后首次运行在 DSH_HOME 创建空数据目录，不携带文献库/PDF；可选配套便携环境包。",
+ "author": "姜军坡",
+ "repository": {
+  "type": "git",
+  "url": "git+https://github.com/Poe323/dsh-hebau-mepda.git"
+ },
+ "homepage": "https://github.com/Poe323/dsh-hebau-mepda#readme",
+ "bugs": {
+  "url": "https://github.com/Poe323/dsh-hebau-mepda/issues"
+ },
+ "type": "module",
+ "license": "MIT",
+ "main": "./index.js",
+ "exports": {
+  ".": "./index.js",
+  "./locale/*.json": "./locale/*.json",
+  "./icon": "./icon.svg"
+ },
+ "files": [
+  "index.js",
+  "lib",
+  "lit",
+  "struct-read",
+  "ocr-suite",
+  "multiomics",
+  "assets",
+  "report-format",
+  "deliverable-review",
+  "project",
+  "publish",
+  "skills",
+  "AUTHORS.md",
+  "LICENSE",
+  "cordis.patch.yml",
+  "locale/*.json",
+  "docs",
+  "icon.svg",
+  "README.md"
+ ],
+ "icon": "./icon.svg",
+ "keywords": [
+  "dsh-plugin",
+  "deepseek-harness",
+  "literature",
+  "paper-search",
+  "openalex",
+  "crossref",
+  "pubmed",
+  "europepmc",
+  "arxiv",
+  "unpaywall",
+  "open-access",
+  "elsevier",
+  "webvpn",
+  "full-text",
+  "knowledge-base",
+  "literature-board",
+  "microecology",
+  "microecological-preparation",
+  "hebau",
+  "mepda"
+ ],
+  "engines": {
+  "node": ">=22.19.0",
+  "dsh": ">=0.3.0-rc.2 <0.4.0"
+ },
+ "dependencies": {
+  "pdfjs-dist": "^5.4.0"
+ },
+ "dsh": {
+  "bundle": {
+   "patch": "./cordis.patch.yml"
+  }
+ }
+}

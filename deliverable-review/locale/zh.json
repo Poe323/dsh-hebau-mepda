@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "交付物审查",
+    "description": "对完成的 .docx 与 .md 文件执行结构、格式与数字溯源检查，并生成独立评审 agent 的提示词。",
+    "detail": "docs/DETAIL.md"
+  }
+}

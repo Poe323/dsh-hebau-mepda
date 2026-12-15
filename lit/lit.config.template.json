@@ -1,0 +1,38 @@
+{
+  "root": "__ROOT__",
+  "db": "__DB__",
+  "topics": [
+    {
+      "code": "06",
+      "name": "脲酶与抑制剂",
+      "priority": 1,
+      "core": true
+    },
+    {
+      "code": "02",
+      "name": "氮循环",
+      "priority": 2,
+      "core": true
+    },
+    {
+      "code": "03",
+      "name": "磷素循环",
+      "priority": 3,
+      "core": true
+    },
+    {
+      "code": "05",
+      "name": "合成菌群",
+      "priority": 4,
+      "core": true
+    }
+  ],
+  "gate": "kb/lit.gate.json",
+  "budget": {
+    "l3PerRound": 6,
+    "maxParallel": 8
+  },
+  "pylib": "__PYLIB__",
+  "reportsDir": "__REPORTS__",
+  "journalMeta": "kb/journal_metrics.json"
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OCR 套件",
+    "description": "在本地知识库里找出没有文字层的扫描版 PDF，用 RapidOCR 多进程识别；有独显时可走 DirectML，实测快 15 倍且输出完全一致。识别结果可分片读回。全程在本机运行，不消耗任何积分。",
+    "detail": "docs/DETAIL.md"
+  }
+}

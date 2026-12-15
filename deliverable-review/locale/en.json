@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Deliverable review",
+    "description": "Runs structural, format and number-provenance checks on finished .docx and .md files, and builds prompts for an independent reviewer.",
+    "detail": "docs/DETAIL.md"
+  }
+}

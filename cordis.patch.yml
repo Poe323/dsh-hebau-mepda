@@ -1,0 +1,31 @@
+# dsh-hebau-mepda bundle layer: self-contained research workbench.
+#
+# One Host row exposing 42 tools:
+#   search / oa / fulltext  — free, keyless, no configuration needed beyond `oaEmail`
+#   board / archive / kb    — local literature workspace generated under DSH_HOME.
+#   lit_*                   — layered literature structuring, gates, citation and
+#                             interactive recommendations.
+#   struct_* / ocr_*        — structured field queries and local GPU/CPU OCR.
+#   omics_*                 — 55 local R figure kinds; assets live in multiomics/assets.
+#   report_format_check / report_kit_install — Chinese report format checker and kit.
+#   deliverable_check / deliverable_review_brief / independent_review_prompt —
+#                             deliverable review and independent-review prompts.
+#   literature_doctor       — checks Python/R/Edge/WebVPN and first-run workspace state.
+#
+# First apply creates DSH_HOME/literature-workbench with project scripts, an
+# empty database and configurations. No literature library, PDFs or OCR text
+# are shipped in this bundle.
+#
+# `sdCipher` and `webvpnBase` come from the campus portal: open any ScienceDirect
+# entry through the WebVPN and copy the long hex string after `/https/77726476706e69737468656265737421`.
+- insert:
+    - id: literature
+      name: dsh-hebau-mepda
+      config:
+        oaEmail: dsh-free-literature@users.noreply.github.com
+        webvpnBase: https://webvpn.hebau.edu.cn
+        sdCipher: e7e056d234336155700b8ca891472636a6d29e640e
+        debugPort: 9222
+        autoLaunch: true
+        boardPort: 8765
+        reviewTimeoutMs: 180000

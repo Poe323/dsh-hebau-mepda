@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Structured reading",
+    "description": "Per-paper structured fields over a local literature base — quantitative results, method conditions, original-page anchor — so values can be filtered and compared across thousands of papers. Unit-aware matching keeps U/g from matching cfu/g. Local only: no API key, no credits.",
+    "detail": "docs/DETAIL.md"
+  }
+}

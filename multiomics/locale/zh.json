@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "多组学绘图",
+    "description": "用本机 R 出投稿级多组学图：多组学热图、火山图、PCA、相关性、箱线图、组成堆叠；输出 600 dpi PNG 与矢量 PDF。",
+    "detail": "README.md"
+  }
+}

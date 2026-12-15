@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OCR suite",
+    "description": "Find scanned PDFs that have no text layer in a local knowledge base and run RapidOCR over them in parallel, on the CPU or on the GPU through DirectML (measured 15x faster with identical output). Read the recognised text back in slices. Runs entirely on this machine: no API key and no credits.",
+    "detail": "docs/DETAIL.md"
+  }
+}

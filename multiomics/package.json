@@ -1,0 +1,37 @@
+{
+  "name": "dsh-multiomics-figures",
+  "version": "0.2.0",
+  "description": "Multi-omics figures for DeepSeek Harness: 55 publication-ready R plot kinds (heatmap, PCoA, LEfSe, PLS-DA, UMAP, genome circle, ...) with journal styling, fully local.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "locale",
+    "skills",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./icon.svg",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "multiomics",
+    "r",
+    "ggplot2",
+    "complexheatmap",
+    "figures"
+  ]
+}
