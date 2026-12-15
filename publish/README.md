@@ -52,13 +52,19 @@ git rev-parse HEAD
 
 ## 3. 托管索引
 
-公开仓库可以使用 Raw 地址：
+公开仓库可以使用 jsDelivr CDN 地址（国内通常比 raw.githubusercontent.com 更稳定）：
+
+```text
+https://cdn.jsdelivr.net/gh/Poe323/dsh-hebau-mepda@main/publish/index.json
+```
+
+也可以开启 GitHub Pages，把 `publish/` 作为静态站点目录，或上传到任意 HTTPS 静态站点。
+
+如果网络能直接访问 GitHub，也可以使用 Raw 地址：
 
 ```text
 https://raw.githubusercontent.com/Poe323/dsh-hebau-mepda/main/publish/index.json
 ```
-
-也可以开启 GitHub Pages，把 `publish/` 作为静态站点目录，或上传到任意 HTTPS 静态站点。
 
 `index.json` 和 `icons/` 必须保持相对位置：
 
@@ -78,7 +84,7 @@ Plugins → Discover → Add index source
 添加索引 URL，例如：
 
 ```text
-https://raw.githubusercontent.com/Poe323/dsh-hebau-mepda/main/publish/index.json
+https://cdn.jsdelivr.net/gh/Poe323/dsh-hebau-mepda@main/publish/index.json
 ```
 
 然后安装 `dsh-hebau-mepda`。
