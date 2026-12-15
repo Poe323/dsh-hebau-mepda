@@ -49,7 +49,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/Poe323/dsh-hebau-mepda.git",
-            "commit": "REPLACE_WITH_40_CHARACTER_COMMIT_SHA"
+      "commit": "81787664a8189b94032571091e77a5ee41a52e64"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.2 <0.4.0"
